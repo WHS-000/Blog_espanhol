@@ -1,2 +1,1 @@
-# blog-de-espanhol-2026
-aqui encontra-se um blog dos principais acontecimentos do 4° ano da ETEP em informática em 2026
+link do site: https://gbtxcrr1.github.io/blog/
