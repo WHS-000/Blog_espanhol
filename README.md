@@ -1,1 +1,1 @@
-link do site: https://gbtxcrr1.github.io/blog/
+link do site: https://whs-000.github.io/Blog_espanhol/
